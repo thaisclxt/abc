@@ -64,13 +64,6 @@
     });
   }
 
-  // Secret mission cards: tap to peek
-  document.querySelectorAll(".secret").forEach(function (card) {
-    card.addEventListener("click", function () {
-      card.classList.toggle("peek");
-    });
-  });
-
   // Count-up numbers
   function countUp(el) {
     var target = parseInt(el.getAttribute("data-count"), 10);
