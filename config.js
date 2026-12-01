@@ -13,9 +13,6 @@ window.ABC_CONFIG = {
   // Empty = "Pre-order" buttons become "Join the waitlist".
   preorderUrl: "",
 
-  // Shown next to the kit, e.g. "$39". Empty = "Price coming soon".
-  price: "",
-
   // Recommended ages, e.g. "Ages 6–10". Empty = hidden.
   ages: "",
 
@@ -24,6 +21,5 @@ window.ABC_CONFIG = {
 
   // Contact details
   email: "contact@abcdreaming.com",
-  phone: "213.774.4953",
   instagram: "https://www.instagram.com/abcdreaming"
 };

@@ -6,10 +6,10 @@ It's a plain HTML/CSS site with no build step, hosted free on GitHub Pages at **
 | File | What it is |
 |---|---|
 | `index.html` | All page content (text, sections, missions) |
-| `config.js` | **Edit this one** for links, price, ages and contact details |
+| `config.js` | **Edit this one** for links, ages, ship date and contact details |
 | `styles.css` | Colors, fonts and layout |
 | `main.js` | Small script that reads `config.js` (you don't need to edit it) |
-| `assets/` | Logo, "always be creating" lettering, bunny |
+| `assets/` | Logo and Captain Hops bunny |
 | `CNAME` | Tells GitHub Pages to use the custom domain |
 
 To preview, open `index.html` in a browser.
@@ -27,10 +27,10 @@ Until it's set, waitlist buttons open an email to contact@abcdreaming.com.
 ## 2. Paid pre-orders
 
 Google Forms can't take payments, so use a payment link instead. The easiest is a
-**Stripe Payment Link** (stripe.com → Payment Links → create a product with your price and turn on
+**Stripe Payment Link** (stripe.com → Payment Links → create a product and turn on
 shipping address collection). Square and Shopify have similar links.
 
-Paste the link into `preorderUrl` in `config.js`, and fill in `price`, `ages` and `shipDate`.
+Paste the link into `preorderUrl` in `config.js`, and fill in `ages` and `shipDate` if you want them shown.
 Until `preorderUrl` is set, all "Pre-order" buttons say "Join the waitlist" instead.
 
 ## 3. Adding your videos
